@@ -3,7 +3,7 @@
 
 package:
   name: r-diagrammer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4205fbf908d8318cf652dbd57f13c5846b652bab02edbaf543ba97ed25e87e36
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
